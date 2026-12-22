@@ -341,8 +341,8 @@ function estimatePillWidth(label, charWidth = 6.7, padX = 18) {
   return Math.round(label.length * charWidth + padX);
 }
 
-/** Standard Mason UI chamfered stone plate defs + outer frame */
-function plateShell(t, id, w, h, rx = 16) {
+/** Standard Mason UI chamfered stone plate defs + outer frame (with optional xOffset) */
+function plateShell(t, id, w, h, rx = 16, xOffset = 0) {
   const defs = `
     <linearGradient id="${id}-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="${t.plateTop}"/>
@@ -374,9 +374,9 @@ function plateShell(t, id, w, h, rx = 16) {
   `;
 
   const frame = `
-    <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="${rx}" fill="url(#${id}-bg)" stroke="url(#${id}-lip)" stroke-width="1.5"/>
-    <rect x="1.5" y="1.5" width="${w - 3}" height="${h - 3}" rx="${rx - 0.75}" fill="url(#${id}-glow)"/>
-    <line x1="${rx + 4}" y1="2.25" x2="${w - rx - 4}" y2="2.25" stroke="${t.innerEdge}" stroke-width="1"/>
+    <rect x="${xOffset + 0.75}" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="${rx}" fill="url(#${id}-bg)" stroke="url(#${id}-lip)" stroke-width="1.5"/>
+    <rect x="${xOffset + 1.5}" y="1.5" width="${w - 3}" height="${h - 3}" rx="${rx - 0.75}" fill="url(#${id}-glow)"/>
+    <line x1="${xOffset + rx + 4}" y1="2.25" x2="${xOffset + w - rx - 4}" y2="2.25" stroke="${t.innerEdge}" stroke-width="1"/>
   `;
 
   return { defs, frame };
@@ -506,12 +506,14 @@ function renderHero(t, data) {
 `;
 }
 
-/** B. Individual Clickable Architectural Project Card (432 x 168) */
-function renderProjectCard(t, project, liveMeta) {
+/** B. Individual Clickable Architectural Project Card (440 x 168 with 8px inner gutter) */
+function renderProjectCard(t, project, liveMeta, side = 'left') {
+  const CANVAS_W = 440;
   const W = 432;
   const H = 168;
+  const xOff = side === 'right' ? 8 : 0;
   const id = `card-${project.slug}-${t.mode}`;
-  const { defs, frame } = plateShell(t, id, W, H, 14);
+  const { defs, frame } = plateShell(t, id, W, H, 14, xOff);
 
   const release = liveMeta?.release || '';
   const stars = liveMeta?.stars || 0;
@@ -523,7 +525,7 @@ function renderProjectCard(t, project, liveMeta) {
   if (badges.length === 0) badges.push({ label: 'MIT', accent: false });
 
   let badgeSvg = '';
-  let rightCursor = W - 20;
+  let rightCursor = xOff + W - 20;
   for (let i = badges.length - 1; i >= 0; i--) {
     const b = badges[i];
     const bw = estimatePillWidth(b.label, 6.4, 16);
@@ -544,7 +546,7 @@ function renderProjectCard(t, project, liveMeta) {
 
   // Bottom carved spec pills
   let pillSvg = '';
-  let px = 22;
+  let px = xOff + 22;
   for (const pill of project.pills) {
     const pw = estimatePillWidth(pill, 6.3, 18);
     pillSvg += `
@@ -555,25 +557,25 @@ function renderProjectCard(t, project, liveMeta) {
   }
 
   const siteLabel = project.site
-    ? `<text x="${W - 34}" y="141" text-anchor="end" fill="${t.muted}" font-family="${FONT_MONO}" font-size="10" font-weight="500">${esc(project.site)}</text>${arrowNE(W - 29, 134, t.muted, 6.5, 1.25)}`
-    : arrowNE(W - 29, 134, t.micro, 7, 1.3);
+    ? `<text x="${xOff + W - 34}" y="141" text-anchor="end" fill="${t.muted}" font-family="${FONT_MONO}" font-size="10" font-weight="500">${esc(project.site)}</text>${arrowNE(xOff + W - 29, 134, t.muted, 6.5, 1.25)}`
+    : arrowNE(xOff + W - 29, 134, t.micro, 7, 1.3);
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(project.title)} — ${esc(project.line1)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${CANVAS_W} ${H}" width="${CANVAS_W}" height="${H}" role="img" aria-label="${esc(project.title)} — ${esc(project.line1)}">
   <defs>${defs}</defs>
   ${frame}
 
   <!-- Top Index & Category -->
-  <text x="22" y="31" fill="${t.micro}" font-family="${FONT_MONO}" font-size="10" font-weight="600" letter-spacing="1.2">${esc(project.index)}  /  <tspan fill="${t.muted}">${esc(project.category)}</tspan></text>
+  <text x="${xOff + 22}" y="31" fill="${t.micro}" font-family="${FONT_MONO}" font-size="10" font-weight="600" letter-spacing="1.2">${esc(project.index)}  /  <tspan fill="${t.muted}">${esc(project.category)}</tspan></text>
   ${badgeSvg}
 
-  <line x1="22" y1="45" x2="${W - 22}" y2="45" stroke="${t.divider}" stroke-width="1"/>
+  <line x1="${xOff + 22}" y1="45" x2="${xOff + W - 22}" y2="45" stroke="${t.divider}" stroke-width="1"/>
 
   <!-- Project Title -->
-  <text x="22" y="72" fill="${t.ink}" font-family="${FONT_SANS}" font-size="19" font-weight="650" letter-spacing="-0.35">${esc(project.title)}</text>
+  <text x="${xOff + 22}" y="72" fill="${t.ink}" font-family="${FONT_SANS}" font-size="19" font-weight="650" letter-spacing="-0.35">${esc(project.title)}</text>
 
   <!-- Concise 2-Line Description -->
-  <text x="22" y="94" fill="${t.body}" font-family="${FONT_SANS}" font-size="12.5" font-weight="400">${esc(project.line1)}</text>
-  <text x="22" y="112" fill="${t.body}" font-family="${FONT_SANS}" font-size="12.5" font-weight="400">${esc(project.line2)}</text>
+  <text x="${xOff + 22}" y="94" fill="${t.body}" font-family="${FONT_SANS}" font-size="12.5" font-weight="400">${esc(project.line1)}</text>
+  <text x="${xOff + 22}" y="112" fill="${t.body}" font-family="${FONT_SANS}" font-size="12.5" font-weight="400">${esc(project.line2)}</text>
 
   <!-- Bottom Carved Spec Pills -->
   ${pillSvg}
@@ -827,14 +829,15 @@ async function main() {
     writeFileSync(join(ASSETS_DIR, `stack-${mode}.svg`), renderStack(t), 'utf8');
     writeFileSync(join(ASSETS_DIR, `stats-${mode}.svg`), renderStats(t, data), 'utf8');
 
-    for (const project of SHOWCASE_PROJECTS) {
+    SHOWCASE_PROJECTS.forEach((project, idx) => {
       const liveMeta = data.repoMap.get(project.repo);
+      const side = idx % 2 === 0 ? 'left' : 'right';
       writeFileSync(
         join(ASSETS_DIR, `card-${project.slug}-${mode}.svg`),
-        renderProjectCard(t, project, liveMeta),
+        renderProjectCard(t, project, liveMeta, side),
         'utf8',
       );
-    }
+    });
   }
 
   console.log(

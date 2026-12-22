@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 168" width="432" height="168" role="img" aria-label="Mason UI — Hand-polished black &amp; white architectural stone">
+  <defs>
+    <linearGradient id="card-mason-ui-light-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcfbf9"/>
+      <stop offset="52%" stop-color="#f5f4f0"/>
+      <stop offset="100%" stop-color="#eceae4"/>
+    </linearGradient>
+    <radialGradient id="card-mason-ui-light-glow" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.92)"/>
+      <stop offset="68%" stop-color="rgba(255,255,255,0)"/>
+    </radialGradient>
+    <linearGradient id="card-mason-ui-light-lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#e6e4dd"/>
+      <stop offset="76%" stop-color="#d5d2ca"/>
+      <stop offset="100%" stop-color="#bfbcb4"/>
+    </linearGradient>
+    <linearGradient id="card-mason-ui-light-well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7e6e1"/>
+      <stop offset="100%" stop-color="#f0efe9"/>
+    </linearGradient>
+    <linearGradient id="card-mason-ui-light-cta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#32343b"/>
+      <stop offset="100%" stop-color="#1a1c21"/>
+    </linearGradient>
+    <linearGradient id="card-mason-ui-light-sub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f5f1"/>
+    </linearGradient>
+  </defs>
+  
+    <rect x="0.75" y="0.75" width="430.5" height="166.5" rx="14" fill="url(#card-mason-ui-light-bg)" stroke="url(#card-mason-ui-light-lip)" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="429" height="165" rx="13.25" fill="url(#card-mason-ui-light-glow)"/>
+    <line x1="18" y1="2.25" x2="414" y2="2.25" stroke="rgba(255,255,255,0.95)" stroke-width="1"/>
+  
+
+  <!-- Top Index & Category -->
+  <text x="22" y="31" fill="#8f939d" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.2">04  /  <tspan fill="#666a73">DESIGN SYSTEM</tspan></text>
+  
+        <rect x="377" y="17" width="35" height="21" rx="6" fill="url(#card-mason-ui-light-well)" stroke="#d6d4cd" stroke-width="1"/>
+        <text x="394.5" y="31" text-anchor="middle" fill="#141518" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500">MIT</text>
+      
+
+  <line x1="22" y1="45" x2="410" y2="45" stroke="#e0dfd9" stroke-width="1"/>
+
+  <!-- Project Title -->
+  <text x="22" y="72" fill="#141518" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" letter-spacing="-0.35">Mason UI</text>
+
+  <!-- Concise 2-Line Description -->
+  <text x="22" y="94" fill="#3a3d45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Hand-polished black &amp; white architectural stone</text>
+  <text x="22" y="112" fill="#3a3d45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">design system for Web (WebGL) &amp; Apple (Metal).</text>
+
+  <!-- Bottom Carved Spec Pills -->
+  
+      <rect x="22" y="126" width="100" height="23" rx="6" fill="url(#card-mason-ui-light-well)" stroke="#d6d4cd" stroke-width="1"/>
+      <text x="72" y="141" text-anchor="middle" fill="#666a73" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500">React · WebGL</text>
+    
+      <rect x="129" y="126" width="113" height="23" rx="6" fill="url(#card-mason-ui-light-well)" stroke="#d6d4cd" stroke-width="1"/>
+      <text x="185.5" y="141" text-anchor="middle" fill="#666a73" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500">SwiftUI · Metal</text>
+    
+  <path d="M403 141 L410 134 M404.8 134 H410 V139.2" fill="none" stroke="#8f939d" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

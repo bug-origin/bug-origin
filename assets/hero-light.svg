@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 268" width="880" height="268" role="img" aria-label="Old Ma (@bug-origin) — Be Less, Doing more">
+  <defs>
+    
+    <linearGradient id="hero-light-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcfbf9"/>
+      <stop offset="52%" stop-color="#f5f4f0"/>
+      <stop offset="100%" stop-color="#eceae4"/>
+    </linearGradient>
+    <radialGradient id="hero-light-glow" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.92)"/>
+      <stop offset="68%" stop-color="rgba(255,255,255,0)"/>
+    </radialGradient>
+    <linearGradient id="hero-light-lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#e6e4dd"/>
+      <stop offset="76%" stop-color="#d5d2ca"/>
+      <stop offset="100%" stop-color="#bfbcb4"/>
+    </linearGradient>
+    <linearGradient id="hero-light-well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7e6e1"/>
+      <stop offset="100%" stop-color="#f0efe9"/>
+    </linearGradient>
+    <linearGradient id="hero-light-cta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#32343b"/>
+      <stop offset="100%" stop-color="#1a1c21"/>
+    </linearGradient>
+    <linearGradient id="hero-light-sub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f5f1"/>
+    </linearGradient>
+  
+    <radialGradient id="hero-light-led" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0a8560" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .pulse { animation: ledPulse 4.2s ease-in-out infinite; }
+    @keyframes ledPulse {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; opacity: 0.9; }
+    }
+  </style>
+
+  
+    <rect x="0.75" y="0.75" width="878.5" height="266.5" rx="18" fill="url(#hero-light-bg)" stroke="url(#hero-light-lip)" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="877" height="265" rx="17.25" fill="url(#hero-light-glow)"/>
+    <line x1="22" y1="2.25" x2="858" y2="2.25" stroke="rgba(255,255,255,0.95)" stroke-width="1"/>
+  
+  
+    <g stroke="rgba(20,21,24,0.055)" stroke-width="1" fill="none">
+      <rect x="676" y="76" width="166" height="114" rx="12"/>
+      <rect x="690" y="90" width="138" height="86" rx="8"/>
+      <rect x="704" y="104" width="110" height="58" rx="5"/>
+      <line x1="658" y1="133" x2="858" y2="133"/>
+      <line x1="759" y1="62" x2="759" y2="202"/>
+    </g>
+    <!-- Precision monochrome stone monolith emblem -->
+    <g transform="translate(759, 133)">
+      <polygon points="0,-28 28,-14 0,0 -28,-14" fill="#ffffff" stroke="#666a73" stroke-opacity="0.45" stroke-width="1"/>
+      <polygon points="-28,-14 0,0 0,28 -28,14" fill="#e6e4dd" stroke="#666a73" stroke-opacity="0.35" stroke-width="1"/>
+      <polygon points="28,-14 0,0 0,28 28,14" fill="#d2d0c8" stroke="#666a73" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+  
+
+  <!-- Subtle architectural registration marks -->
+  <g stroke="rgba(20,21,24,0.22)" stroke-width="1" stroke-linecap="square">
+    <line x1="16" y1="20" x2="24" y2="20"/>
+    <line x1="20" y1="16" x2="20" y2="24"/>
+  </g>
+  <g stroke="rgba(20,21,24,0.22)" stroke-width="1" stroke-linecap="square">
+    <line x1="856" y1="20" x2="864" y2="20"/>
+    <line x1="860" y1="16" x2="860" y2="24"/>
+  </g>
+  <g stroke="rgba(20,21,24,0.22)" stroke-width="1" stroke-linecap="square">
+    <line x1="16" y1="248" x2="24" y2="248"/>
+    <line x1="20" y1="244" x2="20" y2="252"/>
+  </g>
+  <g stroke="rgba(20,21,24,0.22)" stroke-width="1" stroke-linecap="square">
+    <line x1="856" y1="248" x2="864" y2="248"/>
+    <line x1="860" y1="244" x2="860" y2="252"/>
+  </g>
+
+  <!-- Top Hardware Telemetry Bar -->
+  <circle cx="42" cy="34" r="9" fill="url(#hero-light-led)" class="pulse"/>
+  <circle cx="42" cy="34" r="3.4" fill="#0a8560"/>
+  <text x="56" y="38" fill="#141518" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.6">OLD MA  /  @BUG-ORIGIN</text>
+
+  <text x="842" y="38" text-anchor="end" fill="#666a73" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="1.4">BIO: "LAZY PERSON"  ·  EST. 2017</text>
+  <line x1="38" y1="54" x2="842" y2="54" stroke="#e0dfd9" stroke-width="1"/>
+
+  <!-- Authentic BE LESS Stencil Wordmark + Doing more. -->
+  <g transform="translate(38, 78) scale(0.265) translate(-41, -27)" fill="#141518">
+    
+  <path d="M 41 30 H 112 C 145 30 166 50 166 78 C 166 82 165.5 85.5 165 89 H 144 C 144.5 85.5 145 82 145 78 C 145 61 132 51 112 51 H 41 V 30 Z"/>
+  <path d="M 41 104 H 115 C 151 104 174 124 174 152 C 174 180 151 200 115 200 H 41 V 148 H 62 V 179 H 115 C 138 179 153 168 153 152 C 153 136 138 125 115 125 H 41 V 104 Z"/>
+  <rect x="214" y="30" width="105" height="21"/>
+  <path d="M 214 104 H 319 V 125 H 235 V 179 H 321 V 200 H 214 V 104 Z"/>
+  <polygon points="431,32 452,32 452,166 431,192"/>
+  <polygon points="460,179 536,179 536,200 442,200"/>
+  <rect x="568" y="30" width="105" height="21"/>
+  <path d="M 568 104 H 673 V 125 H 589 V 179 H 675 V 200 H 568 V 104 Z"/>
+  <path d="M 808 55 L 791 70 C 781 56 768 48 752 48 C 734 48 728 60 728 73 C 728 81 730 88 734 94 L 710 92 C 708 86 707 79 707 72 C 707 45 725 27 753 27 C 777 27 796 38 808 55 Z"/>
+  <path d="M 741 109 C 756 112 773 116 786 122 C 804 130 813 143 813 161 C 813 187 791 203 756 203 C 728 203 707 190 695 169 L 714 156 C 724 173 739 182 757 182 C 779 182 792 173 792 160 C 792 149 784 141 768 134 C 758 129 749 121 741 109 Z"/>
+  <g transform="translate(148, 0)">
+    <path d="M 808 55 L 791 70 C 781 56 768 48 752 48 C 734 48 728 60 728 73 C 728 81 730 88 734 94 L 710 92 C 708 86 707 79 707 72 C 707 45 725 27 753 27 C 777 27 796 38 808 55 Z"/>
+    <path d="M 741 109 C 756 112 773 116 786 122 C 804 130 813 143 813 161 C 813 187 791 203 756 203 C 728 203 707 190 695 169 L 714 156 C 724 173 739 182 757 182 C 779 182 792 173 792 160 C 792 149 784 141 768 134 C 758 129 749 121 741 109 Z"/>
+  </g>
+
+  </g>
+  <line x1="306" y1="81" x2="306" y2="122" stroke="#e0dfd9" stroke-width="1.25"/>
+  <text x="326" y="112" fill="#666a73" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="300" letter-spacing="-0.3">Doing more.</text>
+
+  <!-- Ironic Minimalist Manifesto -->
+  <text x="38" y="156" fill="#3a3d45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Too lazy for bloated software — so I craft 3 MB native macOS tools,</text>
+  <text x="38" y="178" fill="#3a3d45" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">monochrome stone interfaces, and let local AI agents do the rest.</text>
+
+  <!-- Bottom Carved Hardware Channel -->
+  <rect x="38" y="204" width="804" height="38" rx="10" fill="url(#hero-light-well)" stroke="#d6d4cd" stroke-width="1"/>
+  <line x1="48" y1="204.75" x2="832" y2="204.75" stroke="rgba(24,23,20,0.12)" stroke-width="1"/>
+  <line x1="48" y1="241.5" x2="832" y2="241.5" stroke="rgba(255,255,255,0.92)" stroke-width="1"/>
+
+  <text x="56" y="227" fill="#666a73" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" letter-spacing="0.8"><tspan fill="#8f939d">01</tspan> SWIFT 6 · MACOS</text>
+  <text x="228" y="227" fill="#666a73" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" letter-spacing="0.8"><tspan fill="#8f939d">02</tspan> TAURI · RUST</text>
+  <text x="382" y="227" fill="#666a73" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" letter-spacing="0.8"><tspan fill="#8f939d">03</tspan> LOCAL-FIRST AI</text>
+  <text x="556" y="227" fill="#666a73" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" letter-spacing="0.8"><tspan fill="#8f939d">04</tspan> ZERO BLOAT</text>
+
+  <!-- Signature Extruded Contrast Pill -->
+  <rect x="728" y="210" width="106" height="26" rx="7" fill="url(#hero-light-cta)" stroke="#141518" stroke-width="0.75"/>
+  <text x="775" y="227" text-anchor="middle" fill="#f4f5f7" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.9">BELESS.AI</text>
+  <path d="M817 226 L823.5 219.5 M818.8 219.5 H823.5 V224.2" fill="none" stroke="#f4f5f7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

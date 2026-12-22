@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 176" width="880" height="176" role="img" aria-label="Engineering Focus — Apple Native, Local-First Desktop, AI and Design Systems">
+  <defs>
+    <linearGradient id="stack-dark-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24262c"/>
+      <stop offset="52%" stop-color="#1a1c21"/>
+      <stop offset="100%" stop-color="#131418"/>
+    </linearGradient>
+    <radialGradient id="stack-dark-glow" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.065)"/>
+      <stop offset="68%" stop-color="rgba(255,255,255,0)"/>
+    </radialGradient>
+    <linearGradient id="stack-dark-lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#535762"/>
+      <stop offset="28%" stop-color="#31343d"/>
+      <stop offset="76%" stop-color="#1d1f25"/>
+      <stop offset="100%" stop-color="#0d0e12"/>
+    </linearGradient>
+    <linearGradient id="stack-dark-well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101115"/>
+      <stop offset="100%" stop-color="#16181d"/>
+    </linearGradient>
+    <linearGradient id="stack-dark-cta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f6f8"/>
+      <stop offset="100%" stop-color="#dce0e6"/>
+    </linearGradient>
+    <linearGradient id="stack-dark-sub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#292b32"/>
+      <stop offset="100%" stop-color="#1f2127"/>
+    </linearGradient>
+  </defs>
+  
+    <rect x="0.75" y="0.75" width="878.5" height="174.5" rx="16" fill="url(#stack-dark-bg)" stroke="url(#stack-dark-lip)" stroke-width="1.5"/>
+    <rect x="1.5" y="1.5" width="877" height="173" rx="15.25" fill="url(#stack-dark-glow)"/>
+    <line x1="20" y1="2.25" x2="860" y2="2.25" stroke="rgba(255,255,255,0.11)" stroke-width="1"/>
+  
+  
+      <text x="28" y="35" fill="#636874" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.2">01 / <tspan fill="#8d929e">APPLE NATIVE</tspan></text>
+      <text x="28" y="61" fill="#f3f4f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="650" letter-spacing="-0.25">Sub-5 MB Craft</text>
+      <text x="28" y="83" fill="#c8ccd5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Pure native macOS &amp; iOS apps</text>
+      <text x="28" y="100" fill="#c8ccd5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">with zero third-party bloat.</text>
+
+      <rect x="28" y="114" width="237" height="42" rx="8" fill="url(#stack-dark-well)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+      <text x="39" y="131" fill="#f3f4f6" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="500">Swift 6 · SwiftUI · AppKit</text>
+      <text x="39" y="147" fill="#8d929e" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400">Metal · Vision · ScreenCaptureKit</text>
+    <line x1="293" y1="22" x2="293" y2="154" stroke="rgba(255,255,255,0.085)" stroke-width="1"/>
+      <text x="321" y="35" fill="#636874" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.2">02 / <tspan fill="#8d929e">LOCAL-FIRST DESKTOP</tspan></text>
+      <text x="321" y="61" fill="#f3f4f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="650" letter-spacing="-0.25">Fast &amp; Offline</text>
+      <text x="321" y="83" fill="#c8ccd5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Lightweight desktop engines that</text>
+      <text x="321" y="100" fill="#c8ccd5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">respect memory and privacy.</text>
+
+      <rect x="321" y="114" width="237" height="42" rx="8" fill="url(#stack-dark-well)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+      <text x="332" y="131" fill="#f3f4f6" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="500">Tauri 2 · Rust · TypeScript</text>
+      <text x="332" y="147" fill="#8d929e" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400">React 19 · SQLite · WebGL</text>
+    <line x1="587" y1="22" x2="587" y2="154" stroke="rgba(255,255,255,0.085)" stroke-width="1"/>
+      <text x="615" y="35" fill="#636874" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.2">03 / <tspan fill="#8d929e">AI &amp; DESIGN SYSTEMS</tspan></text>
+      <text x="615" y="61" fill="#f3f4f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="650" letter-spacing="-0.25">Agentic Surfaces</text>
+      <text x="615" y="83" fill="#c8ccd5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Multi-agent collaboration meets</text>
+      <text x="615" y="100" fill="#c8ccd5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">tactile monochrome stone UI.</text>
+
+      <rect x="615" y="114" width="237" height="42" rx="8" fill="url(#stack-dark-well)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+      <text x="626" y="131" fill="#f3f4f6" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="500">Codex CLI · Claude Code · MCP</text>
+      <text x="626" y="147" fill="#8d929e" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400">Mason UI · GenUI · Tokens</text>
+    
+</svg>
